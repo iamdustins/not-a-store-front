@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Magic Walnut Plant Shoppe - A Sanctuary</title>
+    <meta name="description" content="Not a storefront. A sanctuary for rare plants and premium substrates." />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap');
+      
+      html {
+        scroll-behavior: smooth;
+        scroll-padding-top: 80px;
+      }
+
+      body {
+        font-family: 'Space Grotesk', sans-serif;
+        background-color: #121212;
+        color: #e5e5e5;
+      }
+      
+      h1, h2, h3, h4, .font-display {
+        font-family: 'Space Grotesk', sans-serif;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: -0.02em;
+      }
+
+      .font-serif {
+        font-family: 'Libre+Baskerville', serif;
+      }
+
+      .text-accent {
+        color: #FF5722;
+      }
+
+      .bg-accent {
+        background-color: #FF5722;
+      }
+
+      @keyframes fade-in-up {
+        0% { opacity: 0; transform: translateY(20px); }
+        100% { opacity: 1; transform: translateY(0); }
+      }
+
+      .animate-fade-in-up {
+        animation: fade-in-up 0.8s cubic-bezier(0.2, 1, 0.3, 1) forwards;
+      }
+
+      /* Concrete texture overlay */
+      .concrete-overlay::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background-image: url('https://www.transparenttextures.com/patterns/concrete-wall.png');
+        opacity: 0.15;
+        pointer-events: none;
+      }
+
+      .btn-stencil {
+        position: relative;
+        overflow: hidden;
+        border: 2px solid #FF5722;
+        padding: 1rem 2rem;
+        transition: all 0.3s ease;
+      }
+
+      .btn-stencil:hover {
+        background-color: #FF5722;
+        color: #121212;
+        box-shadow: 0 0 15px rgba(255, 87, 34, 0.4);
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.29.0",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>

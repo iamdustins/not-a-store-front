@@ -1,0 +1,9 @@
+{
+  "name": "The Magic Walnut Plant Shoppe",
+  "description": "A botanical sanctuary for rare plants and premium substrates with AI-powered market research.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
